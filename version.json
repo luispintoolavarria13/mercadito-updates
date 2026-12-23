@@ -1,5 +1,5 @@
 {
-  "version": "1.0.3",
+  "version": "1.0.4",
   "url": "https://mercadito.uptodown.com/android",
-  "notes": "Incluye el aviso de actualización dentro de la app, el saludo inicial corregido y las mejoras de supermercados, lista de compras, reportes y pago en efectivo con vuelto."
+  "notes": "Saludo según la hora del día, aviso de actualización dentro de la app y mejoras de supermercados, lista de compras, reportes y pago en efectivo con vuelto."
 }
